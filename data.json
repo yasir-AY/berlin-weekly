@@ -1,0 +1,456 @@
+{
+ "updated": "2026-12-08T12:15:00+01:00",
+ "items": [
+  {
+   "cat": "news",
+   "title": "More colourful emergency call boxes in U-Bahn stations",
+   "summary": "BVG is adding easier-to-spot help points and testing brighter markings.",
+   "details": "BVG is rolling out its new, brightly coloured emergency and information call boxes to more U-Bahn stations so passengers can find help faster. It is also trialling brighter markings on platforms to make stations easier to navigate.",
+   "date": "2026-12-07",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10803911-5559700-bvg-expands-colorful-emergency-call-boxe.en.html"
+  },
+  {
+   "cat": "news",
+   "title": "Night shelter for queer homeless people opens",
+   "summary": "A new overnight shelter specifically for queer people without a home.",
+   "details": "Berlin has opened a night shelter aimed at queer people experiencing homelessness, adding to the city's winter emergency accommodation.",
+   "date": "2026-12-04",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10797812-5559700-shelter-for-queer-homeless-people-opens.en.html"
+  },
+  {
+   "cat": "news",
+   "title": "Berlin Family Pass turns 25, with new offers for 2027",
+   "summary": "The family discount pass gets a 2027 edition with extra deals.",
+   "details": "The Berlin Family Pass (Familienpass) celebrates 25 years. The 2027 edition adds new offers for families on leisure, culture and sport across the city.",
+   "date": "2026-12-01",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10793132-5559700-family-pass-for-berlin-families-with-new.en.html"
+  },
+  {
+   "cat": "news",
+   "title": "Berlin teachers win national award for 'Raketenklasse'",
+   "summary": "A Berlin teaching team was honoured with a national teaching prize.",
+   "details": "A team of Berlin teachers received a national teaching award for their 'Raketenklasse' (rocket class) project.",
+   "date": "2026-11-30",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10790306-5559700-teachers-from-berlin-receive-teaching-aw.en.html"
+  },
+  {
+   "cat": "news",
+   "title": "U5 now runs entirely with new trains",
+   "summary": "U9 is next to get the new fleet, then U6 next year.",
+   "details": "BVG has finished switching line U5 to its new generation of trains. Line U9 is next in line, followed by U6 next year.",
+   "date": "2026-11-27",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10784396-5559700-new-train-fleet-expands-line-u5-now-oper.en.html"
+  },
+  {
+   "cat": "news",
+   "title": "New app shows where volunteers are needed",
+   "summary": "A city app lists current volunteering needs across Berlin.",
+   "details": "A new app helps people find out where volunteers are needed right now in Berlin, so you can match your free time to current needs.",
+   "date": "2026-11-26",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10782044-5559700-volunteering-new-app-shows-where-help-is.en.html"
+  },
+  {
+   "cat": "news",
+   "title": "City Mission asks for sleeping bag donations",
+   "summary": "Demand for emergency shelter is rising as it gets colder.",
+   "details": "The Berliner Stadtmission is asking for donated sleeping bags because more people need emergency shelter this winter.",
+   "date": "2026-11-25",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10778171-5559700-city-mission-calls-for-sleeping-bag-dona.en.html"
+  },
+  {
+   "cat": "transport",
+   "title": "Ringbahn closed at night: Westend – Beusselstraße",
+   "summary": "S41, S42 and S46 don't run on this section 22:00–01:30. Replacement buses run.",
+   "details": "Ringbahn trains (S41, S42, S46) don't run between Westend and Beusselstraße every night this week. Replacement buses connect the stations. Plan extra time for late journeys.",
+   "date": "2026-12-07",
+   "end": "2026-12-11",
+   "time": "22:00–01:30 nightly",
+   "place": "Westend – Beusselstraße",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10790258-5559700-ringbahn-anfang-dezember-mehrfach-unterb.en.html",
+   "tips": [
+    "Replacement buses run during the closure",
+    "Allow extra time after 22:00"
+   ]
+  },
+  {
+   "cat": "events",
+   "title": "Career Day Berlin",
+   "summary": "Job fair for specialists, graduates and career changers.",
+   "details": "A one-day careers fair at the Estrel for specialists and managers, students and graduates, career changers, people returning to work and young professionals.",
+   "date": "2026-12-09",
+   "time": "10:00",
+   "place": "Estrel Berlin",
+   "address": "Sonnenallee 225, 12057 Berlin",
+   "source": "karrieretag.org",
+   "url": "https://www.karrieretag.org/berlin/",
+   "tips": [
+    "Bring copies of your CV"
+   ]
+  },
+  {
+   "cat": "events",
+   "title": "Craft Stories for kids 3–8",
+   "summary": "Free story-and-craft afternoon at the library.",
+   "details": "The Library at the Water Tower runs a free creative afternoon for children aged 3 to 8, with stories and crafts.",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "place": "Bibliothek am Wasserturm, Prenzlauer Berg",
+   "free": true,
+   "price": "Free",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/events/concerts-berlin/all?page=66"
+  },
+  {
+   "cat": "events",
+   "title": "Phoebe Bridgers – The Lost Tour",
+   "summary": "The US singer-songwriter plays the Uber Arena.",
+   "details": "Phoebe Bridgers brings her 2026 'Lost Tour' to Berlin for one night.",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "place": "Uber Arena",
+   "address": "Uber-Platz 1, 10243 Berlin",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/events/concerts-berlin/all?page=90",
+   "tips": [
+    "Nearest stations: Warschauer Straße (S/U)"
+   ]
+  },
+  {
+   "cat": "events",
+   "title": "MEGY CHRISTMAS 2026 drag show",
+   "summary": "Festive comedy drag with Megy B.",
+   "details": "Drag star Megy B. mixes elegance and winter-themed comedy in a Christmas show over two nights.",
+   "date": "2026-12-10",
+   "end": "2026-12-11",
+   "time": "20:00",
+   "place": "Incognito Showpalast",
+   "address": "Hohenstaufenstraße 53, 10779 Berlin",
+   "source": "incognito-berlin.com",
+   "url": "https://incognito-berlin.com/events/"
+  },
+  {
+   "cat": "xmas",
+   "title": "Winter Market at Tempelhof Airport",
+   "summary": "A festive weekend market at the historic airport.",
+   "details": "The 'Winter at the THF' market opens for another weekend at the former Tempelhof Airport, with festive stalls, food and drinks.",
+   "date": "2026-12-11",
+   "end": "2026-12-13",
+   "time": "from 16:00",
+   "place": "Flughafen Tempelhof",
+   "address": "Platz der Luftbrücke 5, 12101 Berlin",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/events/concerts-berlin/all?page=90"
+  },
+  {
+   "cat": "xmas",
+   "title": "Christmas market on Sophienstraße",
+   "summary": "Small weekend market near Hackescher Markt. Free entry.",
+   "details": "A charming weekend Christmas market in the historic Sophienstraße. Combine it with the Hackesche Höfe or Museum Island.",
+   "date": "2026-12-12",
+   "end": "2026-12-13",
+   "time": "Sat 12–20, Sun 11–19",
+   "place": "Sophienstraße, Mitte",
+   "address": "Sophienstraße, 10178 Berlin",
+   "free": true,
+   "price": "Free entry",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/christmas-market-sophienstrasse",
+   "timeline": [
+    {
+     "when": "Sat 12 Dec",
+     "what": "12:00–20:00"
+    },
+    {
+     "when": "Sun 13 Dec",
+     "what": "11:00–19:00"
+    },
+    {
+     "when": "19 & 21 Dec",
+     "what": "Last dates (per visitBerlin)"
+    }
+   ],
+   "tips": [
+    "Tram M1 to Weinmeisterstraße/Gipsstraße"
+   ]
+  },
+  {
+   "cat": "events",
+   "title": "Christmas carol singing in the Kiez",
+   "summary": "Sing carols together at the KulturBrauerei.",
+   "details": "A relaxed sing-along of Christmas carols with a festive neighbourhood atmosphere.",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "place": "Kesselhaus, KulturBrauerei",
+   "address": "Schönhauser Allee 36, 10435 Berlin",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/events/concerts-berlin/all?page=57"
+  },
+  {
+   "cat": "events",
+   "title": "Louis Lewandowski Festival",
+   "summary": "International festival of synagogal choir music.",
+   "details": "Choirs from around the world perform synagogal music named after the Berlin composer Louis Lewandowski. Shops may also open on Sunday 20 Dec because of the festival.",
+   "date": "2026-12-17",
+   "end": "2026-12-20",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/events/december/"
+  },
+  {
+   "cat": "events",
+   "title": "No Angels Christmas concert",
+   "summary": "The band celebrates its first Christmas album live.",
+   "details": "No Angels play an exclusive concert to celebrate their Christmas album 'It's Christmas'.",
+   "date": "2026-12-18",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/event-calendar-berlin-map?page=165"
+  },
+  {
+   "cat": "events",
+   "title": "'Hallelujah' Christmas concert",
+   "summary": "Children's and youth choir with the Kammersymphonie Berlin.",
+   "details": "The traditional family Christmas concert on the fourth Sunday of Advent, with the Deutsche Oper Children's and Youth Choir and the Kammersymphonie Berlin.",
+   "date": "2026-12-20",
+   "time": "20:00",
+   "place": "Apostel-Paulus-Kirche, Schöneberg",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/events/concerts-berlin/all?page=57"
+  },
+  {
+   "cat": "events",
+   "title": "Berlin New Year's Eve Run",
+   "summary": "The traditional last run of the year.",
+   "details": "Finish the year on your feet with Berlin's New Year's Eve run.",
+   "date": "2026-12-31",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/events/december/"
+  },
+  {
+   "cat": "events",
+   "title": "New Year's Eve at the Brandenburg Gate",
+   "summary": "Berlin's big open-air Silvester party.",
+   "details": "The city's largest New Year's Eve celebration, with stages, music and the midnight fireworks around the Brandenburg Gate.",
+   "date": "2026-12-31",
+   "place": "Brandenburger Tor",
+   "address": "Pariser Platz, 10117 Berlin",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/events/december/",
+   "tips": [
+    "Expect security checks and closed streets"
+   ]
+  },
+  {
+   "cat": "xmas",
+   "title": "WeihnachtsZauber at Gendarmenmarkt",
+   "summary": "Berlin's most upmarket Christmas market. Paid entry.",
+   "details": "Set on one of Berlin's most beautiful squares, with an indoor arts-and-crafts tent, heated gourmet food tents and a stage programme. Part of the entry fee goes to cultural and social causes.",
+   "date": "2026-11-23",
+   "end": "2026-12-31",
+   "time": "Sun–Thu 11–22, Fri–Sat 11–23",
+   "place": "Gendarmenmarkt",
+   "address": "Gendarmenmarkt, 10117 Berlin",
+   "price": "Paid entry",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/node/968760",
+   "timeline": [
+    {
+     "when": "Sun–Thu",
+     "what": "11:00–22:00"
+    },
+    {
+     "when": "Fri–Sat",
+     "what": "11:00–23:00"
+    },
+    {
+     "when": "24 Dec",
+     "what": "12:00–18:00"
+    },
+    {
+     "when": "31 Dec",
+     "what": "Last day"
+    }
+   ]
+  },
+  {
+   "cat": "xmas",
+   "title": "Lucia Christmas Market",
+   "summary": "Scandinavian-style market in the brewery courtyards.",
+   "details": "A romantic market with Nordic touches and lights in the courtyards of the KulturBrauerei.",
+   "date": "2026-11-23",
+   "end": "2026-12-22",
+   "place": "KulturBrauerei",
+   "address": "Schönhauser Allee 36, 10435 Berlin",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/events/december/"
+  },
+  {
+   "cat": "xmas",
+   "title": "Winter market at the Humboldt Forum",
+   "summary": "Market at the palace with video projections. Open until 3 Jan.",
+   "details": "A winter market in front of the Berlin Palace and in the Schlüterhof courtyard, with video mappings made for the location. One of the few markets open between Christmas and New Year.",
+   "date": "2026-11-18",
+   "end": "2027-01-03",
+   "place": "Humboldt Forum",
+   "address": "Schlossplatz, 10178 Berlin",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/christmas-markets/8360550-3230598-weihnachtsmarkt-am-humboldt-forum.en.html"
+  },
+  {
+   "cat": "xmas",
+   "title": "Christmas market at the Rotes Rathaus",
+   "summary": "Ferris wheel and ice rink by City Hall. Open until 3 Jan.",
+   "details": "A big central market at Berlin's City Hall with a Ferris wheel and skating rink, open into the new year.",
+   "date": "2026-11-23",
+   "end": "2027-01-03",
+   "place": "Rotes Rathaus",
+   "address": "Rathausstraße 15, 10178 Berlin",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/christmas-markets/between-the-years/"
+  },
+  {
+   "cat": "xmas",
+   "title": "Christmas market in Zehlendorf",
+   "summary": "Neighbourhood market in the south-west, open until 30 Dec.",
+   "details": "A local Christmas market in Zehlendorf that stays open between the holidays.",
+   "date": "2026-11-23",
+   "end": "2026-12-30",
+   "place": "Zehlendorf",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/christmas-markets/between-the-years/"
+  },
+  {
+   "cat": "deals",
+   "title": "Shopping Sunday (4th Advent)",
+   "summary": "Shops across Berlin may open for Christmas shopping.",
+   "details": "The last shopping Sunday of the year. Shops, malls and supermarkets across Berlin may open from 13:00 to 20:00. Not every shop uses all hours, so check your store.",
+   "date": "2026-12-20",
+   "time": "13:00–20:00",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/shopping/1784369-2947095-verkaufsoffene-sonntage-in-berlin.en.html"
+  },
+  {
+   "cat": "deals",
+   "title": "Christmas Eve: shops close at 14:00",
+   "summary": "Then closed until Monday 28 December. Plan your food shop.",
+   "details": "Christmas Eve falls on a Thursday. Shops close at 14:00 and stay closed through the holidays and the weekend, reopening on Monday 28 December.",
+   "date": "2026-12-24",
+   "time": "closes 14:00",
+   "source": "MonsterDealz",
+   "url": "https://www.monsterdealz.de/magazin/verkaufsoffener-sonntag-dezember-2026",
+   "timeline": [
+    {
+     "when": "Thu 24 Dec",
+     "what": "Shops close 14:00"
+    },
+    {
+     "when": "Fri 25 – Sun 27 Dec",
+     "what": "Closed"
+    },
+    {
+     "when": "Mon 28 Dec",
+     "what": "Shops reopen"
+    }
+   ]
+  },
+  {
+   "cat": "deals",
+   "title": "Berlin Family Pass 2027",
+   "summary": "Discount pass for families, now with extra offers.",
+   "details": "The Familienpass gives families discounts on leisure, culture and sport around Berlin. The 2027 edition marks its 25th year with new offers.",
+   "date": "2026-12-01",
+   "end": "2027-12-31",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10793132-5559700-family-pass-for-berlin-families-with-new.en.html"
+  },
+  {
+   "cat": "holidays",
+   "title": "Last school day before Christmas",
+   "summary": "Holidays run 23 Dec – 2 Jan. School restarts Mon 4 Jan.",
+   "details": "Tuesday 22 December is the last school day of the year in Berlin. The Christmas holidays last from 23 December to 2 January.",
+   "date": "2026-12-22",
+   "source": "kalenderpedia",
+   "url": "https://www.kalenderpedia.de/ferien/ferien-berlin-2027.html",
+   "timeline": [
+    {
+     "when": "Tue 22 Dec",
+     "what": "Last school day"
+    },
+    {
+     "when": "Wed 23 Dec – Sat 2 Jan",
+     "what": "Christmas holidays"
+    },
+    {
+     "when": "Mon 4 Jan",
+     "what": "School starts again"
+    }
+   ]
+  },
+  {
+   "cat": "holidays",
+   "title": "Christmas school holidays",
+   "summary": "Berlin schools are closed.",
+   "details": "Christmas school holidays for all Berlin schools.",
+   "date": "2026-12-23",
+   "end": "2027-01-02",
+   "source": "Berlin parliament calendar",
+   "url": "https://www.parlament-berlin.de/media/download/5261"
+  },
+  {
+   "cat": "holidays",
+   "title": "Christmas Day",
+   "summary": "Public holiday. Shops and offices closed.",
+   "details": "First Christmas Day is a public holiday across Germany.",
+   "date": "2026-12-25",
+   "holiday": true,
+   "source": "KMK",
+   "url": "https://schulferien-deutschland.org/api/pdf/berlin/2026"
+  },
+  {
+   "cat": "holidays",
+   "title": "Boxing Day",
+   "summary": "Public holiday. Shops closed.",
+   "details": "Second Christmas Day is a public holiday. It falls on a Saturday this year.",
+   "date": "2026-12-26",
+   "holiday": true,
+   "source": "KMK",
+   "url": "https://schulferien-deutschland.org/api/pdf/berlin/2026"
+  },
+  {
+   "cat": "holidays",
+   "title": "New Year's Day",
+   "summary": "Public holiday. Shops and offices closed.",
+   "details": "1 January is a public holiday, on a Friday in 2027.",
+   "date": "2027-01-01",
+   "holiday": true,
+   "source": "KMK",
+   "url": "https://schulferien-deutschland.org/api/pdf/berlin/2026"
+  },
+  {
+   "cat": "holidays",
+   "title": "Winter school holidays",
+   "summary": "One week off for Berlin schools.",
+   "details": "Berlin's winter school holidays.",
+   "date": "2027-02-01",
+   "end": "2027-02-06",
+   "source": "kalenderpedia",
+   "url": "https://www.kalenderpedia.de/ferien/ferien-berlin-2027.html"
+  },
+  {
+   "cat": "holidays",
+   "title": "International Women's Day",
+   "summary": "Public holiday in Berlin only. A Monday in 2027.",
+   "details": "Berlin is one of only two German states where 8 March is a public holiday.",
+   "date": "2027-03-08",
+   "holiday": true,
+   "source": "calendar.center",
+   "url": "https://calendar.center/de/schulferien/berlin/2026-2027/"
+  }
+ ]
+}
