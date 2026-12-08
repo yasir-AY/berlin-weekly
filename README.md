@@ -1,11 +1,11 @@
-# Berlin Daily – website setup guide
+# Berlin Weekly – website setup guide
 
 Your website has two files:
 
 - **index.html**: the app (design, screens, buttons). You rarely change this.
 - **data.json**: the content (news, events, markets, deals, holidays, transport). This is the file you replace when you update.
 
-When you're done, your site will be at: **https://yasir-ay.github.io/berlin-daily/**
+When you're done, your site will be at: **https://yasir-ay.github.io/berlin-weekly/**
 
 ---
 
@@ -14,7 +14,7 @@ When you're done, your site will be at: **https://yasir-ay.github.io/berlin-dail
 ### 1. Create the repository
 1. Sign in to GitHub as **yasir-AY**.
 2. Click **+** (top right) → **New repository**.
-3. Repository name: `berlin-daily`
+3. Repository name: `berlin-weekly`
 4. Choose **Public**. Free GitHub Pages needs a public repository.
 5. Tick **Add a README file**.
 6. Click **Create repository**.
@@ -28,7 +28,7 @@ When you're done, your site will be at: **https://yasir-ay.github.io/berlin-dail
 1. In the repository, open **Settings** → **Pages** (left menu).
 2. Under **Build and deployment** → **Source**, choose **Deploy from a branch**.
 3. Branch: **main**, folder: **/ (root)** → **Save**.
-4. Wait 1–2 minutes and refresh the Pages settings page. It shows "Your site is live at https://yasir-ay.github.io/berlin-daily/".
+4. Wait 1–2 minutes and refresh the Pages settings page. It shows "Your site is live at https://yasir-ay.github.io/berlin-weekly/".
 5. Open the link on your phone. In Safari: Share → **Add to Home Screen**. In Chrome: ⋮ → **Add to Home screen**. It then opens like an app.
 
 ---

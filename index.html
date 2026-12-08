@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Berlin news, events, Christmas markets, deals, holidays and transport updates in English.">
 <meta name="theme-color" content="#ffcc00">
-<title>Berlin Daily</title>
+<title>Berlin Weekly</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -230,6 +230,40 @@ a{color:inherit}button{font:inherit;color:inherit}
   <div class="panel" id="panel"></div>
 </div>
 
+<style>
+/* Larger screens: wider layout, grids instead of swipe rows, sidebar navigation */
+@media (min-width:700px){
+  body{font-size:16px}
+  .wrap{max-width:1080px;padding:0 28px}
+  .rail{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));overflow:visible;margin:0;padding:2px 0 8px;scroll-snap-type:none}
+  .hlw{display:flex}.hlw .hl,.hl{width:auto;flex:1}
+  .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .days{margin:0;padding:4px 0 10px}.chips{margin:0;padding:2px 0 8px}
+  .hello{font-size:34px}
+  .panel{top:40px;bottom:40px;border-radius:22px;max-width:760px}
+  .share .box{bottom:auto;top:50%;transform:translateY(-50%);border-radius:22px;max-width:480px}
+}
+@media (min-width:1000px){
+  body{padding-bottom:0;padding-left:232px}
+  .tabs{top:0;bottom:0;right:auto;width:232px;border-top:0;border-right:1px solid var(--line);padding:28px 14px 20px;background:#fff}
+  .tabs .wrap{display:flex;flex-direction:column;gap:4px;padding:0;max-width:none}
+  .tab{grid-auto-flow:column;justify-content:start;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;font-size:15px;text-align:left}
+  .tab:hover{background:var(--soft)}
+  .tab[aria-current="page"]{background:color-mix(in srgb,var(--brand) 28%,#fff)}
+  .tab[aria-current="page"]::after{display:none}
+  .wrap{max-width:1180px}
+  .tiles{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .tile{min-height:124px}
+  .list{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #v-week .list,#v-cat .list,#v-news .list,#v-saved .list,#v-search .list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hdr{padding-top:28px}
+}
+@media (min-width:1400px){
+  .wrap{max-width:1320px}
+  .list{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+</style>
 <script>
 
 function start(DATA){
@@ -375,7 +409,7 @@ function gcal(it){const r=calRange(it);const p=new URLSearchParams({action:"TEMP
 function ics(it){
   const r=calRange(it),e=s=>String(s||"").replace(/[\\,;]/g,m=>"\\"+m).replace(/\n/g,"\\n");
   const now=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
-  return["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Berlin Daily//EN","BEGIN:VEVENT","UID:"+key(it).replace(/\W/g,"")+"@berlin-daily","DTSTAMP:"+now,
+  return["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Berlin Weekly//EN","BEGIN:VEVENT","UID:"+key(it).replace(/\W/g,"")+"@berlin-weekly","DTSTAMP:"+now,
     r.timed?"DTSTART;TZID=Europe/Berlin:"+r.a:"DTSTART;VALUE=DATE:"+r.a, r.timed?"DTEND;TZID=Europe/Berlin:"+r.b:"DTEND;VALUE=DATE:"+r.b,
     "SUMMARY:"+e(it.title),"DESCRIPTION:"+e((it.details||it.summary)+"\n"+it.url),"LOCATION:"+e(locText(it)),"URL:"+it.url,
     "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+e(it.title),"TRIGGER:"+(r.timed?"-PT2H":"-PT15H"),"END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
@@ -437,7 +471,7 @@ const shareBox=document.getElementById("share"),shMsg=document.getElementById("s
 let shLinkUrl=APP_URL;
 function openShare(id){
   let text;
-  if(id==="app"){shLinkUrl=APP_URL;text="Berlin Daily: news, events, Christmas markets, deals and holidays in Berlin, updated every morning.\n"+APP_URL;document.getElementById("shTitle").textContent="Share Berlin Daily"}
+  if(id==="app"){shLinkUrl=APP_URL;text="Berlin Weekly: news, events, Christmas markets, deals and holidays in Berlin, updated regularly.\n"+APP_URL;document.getElementById("shTitle").textContent="Share Berlin Weekly"}
   else{const it=items.find(x=>x.id===+id);if(!it)return;shLinkUrl=APP_URL+"#"+itemHash(it);
     text=[it.title,whenText(it),it.place?"Where: "+[it.place,it.address].filter(Boolean).join(", "):"",it.summary,"","Details: "+shLinkUrl,"Source: "+it.url].filter((l,i)=>l!==""||i===4).join("\n");
     document.getElementById("shTitle").textContent="Share “"+it.title+"”"}
@@ -454,7 +488,7 @@ async function copy(t,label){
 }
 document.getElementById("shLink").onclick=()=>copy(shLinkUrl,"Link");
 const shMoreBtn=document.getElementById("shMore");
-if(shMoreBtn)shMoreBtn.onclick=async()=>{try{await navigator.share({title:"Berlin Daily",text:shMsg.value})}catch(e){}};
+if(shMoreBtn)shMoreBtn.onclick=async()=>{try{await navigator.share({title:"Berlin Weekly",text:shMsg.value})}catch(e){}};
 document.getElementById("shText").onclick=()=>copy(shMsg.value,"Message");
 shareBox.addEventListener("click",e=>{if(e.target.closest("[data-shclose]"))shareBox.classList.remove("open")});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")shareBox.classList.remove("open")},true);
