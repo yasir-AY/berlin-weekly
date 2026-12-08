@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Berlin news, events, Christmas markets, deals, holidays and transport updates in English.">
 <meta name="theme-color" content="#ffcc00">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -24,7 +24,7 @@
 body{font:15px/1.5 var(--body);padding-bottom:84px}
 h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:-.01em}
 a{color:inherit}button{font:inherit;color:inherit}
-.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
 :focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:8px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -32,7 +32,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 <body>
 
 <style>
-.hdr{padding:20px 0 6px}
+.hdr{padding-top:max(20px,env(safe-area-inset-top));padding-bottom:6px}
 .hdr .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .logo{display:flex;align-items:center;gap:10px}
 .logo b{width:40px;height:40px;border-radius:12px;background:var(--brand);display:grid;place-items:center;font:800 18px var(--display)}
@@ -57,7 +57,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 .sec{margin:22px 0 10px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .sec h2{font-size:20px;font-weight:800}
 .sec button{background:none;border:0;color:var(--muted);font-weight:600;cursor:pointer;font-size:14px}
-.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 16px 8px;margin:0 -16px;scrollbar-width:none}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;padding:2px 16px 8px;margin:0 -16px;scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
 .hl{flex:none;width:250px;scroll-snap-align:start;border-radius:18px;overflow:hidden;background:var(--bg);border:1px solid var(--line);cursor:pointer;text-align:left;padding:0;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(18,24,38,.06)}
 .hl .art{height:96px;position:relative}
@@ -107,7 +107,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 </section>
 
 <style>
-.days{display:flex;gap:8px;overflow-x:auto;padding:4px 16px 10px;margin:0 -16px;scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:3}
+.days{display:flex;gap:8px;overflow-x:auto;scroll-padding-inline:16px;padding:4px 16px 10px;margin:0 -16px;scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:3}
 .days::-webkit-scrollbar{display:none}
 .day{flex:none;width:58px;border:1px solid var(--line);background:var(--bg);border-radius:16px;padding:8px 0;text-align:center;cursor:pointer;display:grid;gap:2px}
 .day small{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase}
