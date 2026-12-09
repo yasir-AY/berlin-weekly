@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:15:00+01:00",
+ "updated": "2026-12-09T09:30:00+01:00",
  "items": [
   {
    "cat": "news",
@@ -235,16 +235,20 @@
   {
    "cat": "events",
    "title": "New Year's Eve at the Brandenburg Gate",
-   "summary": "Berlin's big open-air Silvester party.",
-   "details": "The city's largest New Year's Eve celebration, with stages, music and the midnight fireworks around the Brandenburg Gate.",
+   "summary": "Free open-air party with DJs and a midnight fireworks show; ticket needed.",
+   "details": "Berlin's official New Year's Eve celebration returns to the Brandenburg Gate with DJ sets, food and drink stands and a big fireworks show over the Quadriga at midnight, followed by music until about 01:00. Entry is free but you need a ticket, with tickets expected from mid-December.",
    "date": "2026-12-31",
    "place": "Brandenburger Tor",
-   "address": "Pariser Platz, 10117 Berlin",
+   "address": "Platz des 18. März / Straße des 17. Juni, 10117 Berlin",
    "source": "berlin.de",
-   "url": "https://www.berlin.de/en/events/december/",
+   "url": "https://www.berlin.de/en/events/3303144-2842498-new-years-eve-party-brandenburg-gate.html",
    "tips": [
-    "Expect security checks and closed streets"
-   ]
+    "Free tickets are limited, so reserve early",
+    "Expect security checks and closed streets",
+    "Check ticket details on berlin.de"
+   ],
+   "time": "20:00 (doors)",
+   "free": true
   },
   {
    "cat": "xmas",
@@ -451,6 +455,42 @@
    "holiday": true,
    "source": "calendar.center",
    "url": "https://calendar.center/de/schulferien/berlin/2026-2027/"
+  },
+  {
+   "cat": "news",
+   "title": "BVG announces new safety measures and longer trains",
+   "summary": "BVG presented new passenger-safety measures and longer trains on 9 December, plus new tram announcements for passengers.",
+   "details": "Berlin's public transport company announced new safety measures, longer trains and improved tram announcements to better support passengers.",
+   "date": "2026-12-09",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/"
+  },
+  {
+   "cat": "news",
+   "title": "A111 motorway still closed after serious accident",
+   "summary": "Investigations and repairs continue on the A111 after a driver lost control of his vehicle.",
+   "details": "The A111 in Berlin stays closed while investigators and repair crews work after a serious accident. Plan alternative routes.",
+   "date": "2026-12-08",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/"
+  },
+  {
+   "cat": "news",
+   "title": "Germany debates a nationwide ban on private fireworks",
+   "summary": "A possible national ban on private fireworks is being discussed, but not before a later year.",
+   "details": "Germany may follow the Netherlands and ban private fireworks, though not immediately. Berlin's New Year's Eve rules still apply for now.",
+   "date": "2026-12-05",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/"
+  },
+  {
+   "cat": "news",
+   "title": "Students to protest military conscription in Berlin",
+   "summary": "Two demonstrations are planned in Berlin as part of a nationwide school strike.",
+   "details": "Two demonstrations will take place in Berlin as part of a nationwide school strike against the new military service rules. Expect some street closures.",
+   "date": "2026-12-04",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/"
   }
  ]
 }
