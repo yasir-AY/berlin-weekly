@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:30:00+01:00",
+ "updated": "2026-12-14T10:00:00+01:00",
  "items": [
   {
    "cat": "news",
@@ -36,162 +36,6 @@
    "date": "2026-11-30",
    "source": "berlin.de",
    "url": "https://www.berlin.de/en/news/10790306-5559700-teachers-from-berlin-receive-teaching-aw.en.html"
-  },
-  {
-   "cat": "news",
-   "title": "U5 now runs entirely with new trains",
-   "summary": "U9 is next to get the new fleet, then U6 next year.",
-   "details": "BVG has finished switching line U5 to its new generation of trains. Line U9 is next in line, followed by U6 next year.",
-   "date": "2026-11-27",
-   "source": "berlin.de",
-   "url": "https://www.berlin.de/en/news/10784396-5559700-new-train-fleet-expands-line-u5-now-oper.en.html"
-  },
-  {
-   "cat": "news",
-   "title": "New app shows where volunteers are needed",
-   "summary": "A city app lists current volunteering needs across Berlin.",
-   "details": "A new app helps people find out where volunteers are needed right now in Berlin, so you can match your free time to current needs.",
-   "date": "2026-11-26",
-   "source": "berlin.de",
-   "url": "https://www.berlin.de/en/news/10782044-5559700-volunteering-new-app-shows-where-help-is.en.html"
-  },
-  {
-   "cat": "news",
-   "title": "City Mission asks for sleeping bag donations",
-   "summary": "Demand for emergency shelter is rising as it gets colder.",
-   "details": "The Berliner Stadtmission is asking for donated sleeping bags because more people need emergency shelter this winter.",
-   "date": "2026-11-25",
-   "source": "berlin.de",
-   "url": "https://www.berlin.de/en/news/10778171-5559700-city-mission-calls-for-sleeping-bag-dona.en.html"
-  },
-  {
-   "cat": "transport",
-   "title": "Ringbahn closed at night: Westend – Beusselstraße",
-   "summary": "S41, S42 and S46 don't run on this section 22:00–01:30. Replacement buses run.",
-   "details": "Ringbahn trains (S41, S42, S46) don't run between Westend and Beusselstraße every night this week. Replacement buses connect the stations. Plan extra time for late journeys.",
-   "date": "2026-12-07",
-   "end": "2026-12-11",
-   "time": "22:00–01:30 nightly",
-   "place": "Westend – Beusselstraße",
-   "source": "berlin.de",
-   "url": "https://www.berlin.de/en/news/10790258-5559700-ringbahn-anfang-dezember-mehrfach-unterb.en.html",
-   "tips": [
-    "Replacement buses run during the closure",
-    "Allow extra time after 22:00"
-   ]
-  },
-  {
-   "cat": "events",
-   "title": "Career Day Berlin",
-   "summary": "Job fair for specialists, graduates and career changers.",
-   "details": "A one-day careers fair at the Estrel for specialists and managers, students and graduates, career changers, people returning to work and young professionals.",
-   "date": "2026-12-09",
-   "time": "10:00",
-   "place": "Estrel Berlin",
-   "address": "Sonnenallee 225, 12057 Berlin",
-   "source": "karrieretag.org",
-   "url": "https://www.karrieretag.org/berlin/",
-   "tips": [
-    "Bring copies of your CV"
-   ]
-  },
-  {
-   "cat": "events",
-   "title": "Craft Stories for kids 3–8",
-   "summary": "Free story-and-craft afternoon at the library.",
-   "details": "The Library at the Water Tower runs a free creative afternoon for children aged 3 to 8, with stories and crafts.",
-   "date": "2026-12-09",
-   "time": "16:00",
-   "place": "Bibliothek am Wasserturm, Prenzlauer Berg",
-   "free": true,
-   "price": "Free",
-   "source": "visitBerlin",
-   "url": "https://www.visitberlin.de/en/events/concerts-berlin/all?page=66"
-  },
-  {
-   "cat": "events",
-   "title": "Phoebe Bridgers – The Lost Tour",
-   "summary": "The US singer-songwriter plays the Uber Arena.",
-   "details": "Phoebe Bridgers brings her 2026 'Lost Tour' to Berlin for one night.",
-   "date": "2026-12-10",
-   "time": "20:00",
-   "place": "Uber Arena",
-   "address": "Uber-Platz 1, 10243 Berlin",
-   "source": "visitBerlin",
-   "url": "https://www.visitberlin.de/en/events/concerts-berlin/all?page=90",
-   "tips": [
-    "Nearest stations: Warschauer Straße (S/U)"
-   ]
-  },
-  {
-   "cat": "events",
-   "title": "MEGY CHRISTMAS 2026 drag show",
-   "summary": "Festive comedy drag with Megy B.",
-   "details": "Drag star Megy B. mixes elegance and winter-themed comedy in a Christmas show over two nights.",
-   "date": "2026-12-10",
-   "end": "2026-12-11",
-   "time": "20:00",
-   "place": "Incognito Showpalast",
-   "address": "Hohenstaufenstraße 53, 10779 Berlin",
-   "source": "incognito-berlin.com",
-   "url": "https://incognito-berlin.com/events/"
-  },
-  {
-   "cat": "xmas",
-   "title": "Winter Market at Tempelhof Airport",
-   "summary": "A festive weekend market at the historic airport.",
-   "details": "The 'Winter at the THF' market opens for another weekend at the former Tempelhof Airport, with festive stalls, food and drinks.",
-   "date": "2026-12-11",
-   "end": "2026-12-13",
-   "time": "from 16:00",
-   "place": "Flughafen Tempelhof",
-   "address": "Platz der Luftbrücke 5, 12101 Berlin",
-   "source": "visitBerlin",
-   "url": "https://www.visitberlin.de/en/events/concerts-berlin/all?page=90"
-  },
-  {
-   "cat": "xmas",
-   "title": "Christmas market on Sophienstraße",
-   "summary": "Small weekend market near Hackescher Markt. Free entry.",
-   "details": "A charming weekend Christmas market in the historic Sophienstraße. Combine it with the Hackesche Höfe or Museum Island.",
-   "date": "2026-12-12",
-   "end": "2026-12-13",
-   "time": "Sat 12–20, Sun 11–19",
-   "place": "Sophienstraße, Mitte",
-   "address": "Sophienstraße, 10178 Berlin",
-   "free": true,
-   "price": "Free entry",
-   "source": "visitBerlin",
-   "url": "https://www.visitberlin.de/en/christmas-market-sophienstrasse",
-   "timeline": [
-    {
-     "when": "Sat 12 Dec",
-     "what": "12:00–20:00"
-    },
-    {
-     "when": "Sun 13 Dec",
-     "what": "11:00–19:00"
-    },
-    {
-     "when": "19 & 21 Dec",
-     "what": "Last dates (per visitBerlin)"
-    }
-   ],
-   "tips": [
-    "Tram M1 to Weinmeisterstraße/Gipsstraße"
-   ]
-  },
-  {
-   "cat": "events",
-   "title": "Christmas carol singing in the Kiez",
-   "summary": "Sing carols together at the KulturBrauerei.",
-   "details": "A relaxed sing-along of Christmas carols with a festive neighbourhood atmosphere.",
-   "date": "2026-12-13",
-   "time": "16:00",
-   "place": "Kesselhaus, KulturBrauerei",
-   "address": "Schönhauser Allee 36, 10435 Berlin",
-   "source": "visitBerlin",
-   "url": "https://www.visitberlin.de/en/events/concerts-berlin/all?page=57"
   },
   {
    "cat": "events",
@@ -491,6 +335,73 @@
    "date": "2026-12-04",
    "source": "The Berliner",
    "url": "https://www.the-berliner.com/english-news-berlin/"
+  },
+  {
+   "cat": "news",
+   "title": "Berliner Tafel seeks volunteers after Christmas",
+   "summary": "The food bank needs help packing 5,200 food bags because many regular volunteers are away.",
+   "details": "Berlin's food bank, the Berliner Tafel, is looking for volunteers to help pack 5,200 food bags after Christmas, as many of its regular helpers will be away.",
+   "date": "2026-12-14",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10818302-5559700-berliner-tafel-is-looking-for-volunteers.en.html"
+  },
+  {
+   "cat": "news",
+   "title": "Loud bangs across Berlin: police give the all-clear",
+   "summary": "Police say a combined heat and power plant caused the noise heard in parts of the city.",
+   "details": "Many people heard loud bangs on Saturday. Police said a combined heat and power plant caused the noise and gave the all-clear.",
+   "date": "2026-12-12",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10816034-5559700-loud-bangs-in-berlin%E2%80%93police-give-the-a.en.html"
+  },
+  {
+   "cat": "news",
+   "title": "Forest condition report: Berlin's trees in worse shape",
+   "summary": "More than half of Berlin's trees show clear damage, according to the latest report.",
+   "details": "The annual forest condition report finds that Berlin's trees are in worse shape than before, with more than half showing clear damage.",
+   "date": "2026-12-11",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10813997-5559700-forest-condition-report-berlins-forests-.en.html"
+  },
+  {
+   "cat": "news",
+   "title": "Berlin bids to host Expo 2035",
+   "summary": "The city wants to host the world's fair, but hurdles remain before pavilions can be built.",
+   "details": "Berlin is pursuing the Expo 2035 world's fair. Several hurdles remain before any pavilions can be built.",
+   "date": "2026-12-08",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10807115-5559700-berlin-wants-to-host-expo-2035.en.html"
+  },
+  {
+   "cat": "news",
+   "title": "Diphtheria: vaccination advisory board urges shots",
+   "summary": "Ten cases in Berlin this year is well above earlier years.",
+   "details": "With ten diphtheria cases in Berlin this year, well above previous years, a vaccination advisory board is urging people to get vaccinated.",
+   "date": "2026-12-08",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/news/10805045-5559700-vaccination-advisory-board-recommends-va.en.html"
+  },
+  {
+   "cat": "events",
+   "title": "Berlin Philharmonic Brass: pre-Christmas concert",
+   "summary": "The Philharmonic's brass ensemble plays a festive pre-Christmas programme.",
+   "details": "The Berlin Philharmonic Brass Ensemble performs a festive pre-Christmas concert of brilliant sound, quiet tradition and Christmas joy.",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "place": "Kammermusiksaal (Philharmonie)",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/events/2771/all?page=26"
+  },
+  {
+   "cat": "events",
+   "title": "Christmas concert with Sonat Vox",
+   "summary": "Vocal ensemble Sonat Vox sings Advent and Christmas choral music.",
+   "details": "The acclaimed vocal ensemble Sonat Vox performs an atmospheric programme of choral music for Advent and Christmas.",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "place": "St Ludwig's Church, Wilmersdorf",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/events/concerts/all?page=39"
   }
  ]
 }
