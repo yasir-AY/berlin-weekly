@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:00:00+01:00",
+ "updated": "2026-12-14T10:30:00+01:00",
  "items": [
   {
    "cat": "news",
@@ -402,6 +402,42 @@
    "place": "St Ludwig's Church, Wilmersdorf",
    "source": "visitBerlin",
    "url": "https://www.visitberlin.de/en/events/concerts/all?page=39"
+  },
+  {
+   "cat": "news",
+   "title": "Berlin protests the election of an AfD politician in Saxony-Anhalt",
+   "summary": "Demonstrations in Berlin target the vote as the AfD is set to lead a German state for the first time.",
+   "details": "Berlin saw protests against the election of an AfD politician in Saxony-Anhalt, where the party is poised to lead a German state for the first time since 1945.",
+   "date": "2026-12-09",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/berlin-protests-against-the-election-of-afd-politician-in-sachsen-anhalt/"
+  },
+  {
+   "cat": "news",
+   "title": "Missing dog returned after four and a half years",
+   "summary": "A dog stolen years ago was returned to its owners on St. Nicholas' Day.",
+   "details": "A dog that went missing four and a half years ago was reunited with its owners on 7 December, St. Nicholas' Day.",
+   "date": "2026-12-07",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/missing-dog-returned-to-owner-after-four-and-a-half-years/"
+  },
+  {
+   "cat": "news",
+   "title": "Support for socialising housing is falling",
+   "summary": "An rbb survey finds only 35% still view the idea favourably.",
+   "details": "An rbb survey shows that only 35% of Berliners still see the idea of socialising large housing companies in a positive light.",
+   "date": "2026-12-04",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/socialisation-plans-are-becoming-increasingly-unpopular/"
+  },
+  {
+   "cat": "news",
+   "title": "Psychiatric hospital overcrowding hits a record",
+   "summary": "The health senator says the hospitals are full and cannot take more patients.",
+   "details": "Health senator Ina Czyborra says Berlin's psychiatric hospitals are full and cannot take in more patients.",
+   "date": "2026-12-03",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/overcrowding-in-berlins-psychiatric-hospitals-reaches-record-high/"
   }
  ]
 }
