@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:30:00+01:00",
+ "updated": "2026-12-16T10:00:00+01:00",
  "items": [
   {
    "cat": "news",
@@ -18,24 +18,6 @@
    "date": "2026-12-04",
    "source": "berlin.de",
    "url": "https://www.berlin.de/en/news/10797812-5559700-shelter-for-queer-homeless-people-opens.en.html"
-  },
-  {
-   "cat": "news",
-   "title": "Berlin Family Pass turns 25, with new offers for 2027",
-   "summary": "The family discount pass gets a 2027 edition with extra deals.",
-   "details": "The Berlin Family Pass (Familienpass) celebrates 25 years. The 2027 edition adds new offers for families on leisure, culture and sport across the city.",
-   "date": "2026-12-01",
-   "source": "berlin.de",
-   "url": "https://www.berlin.de/en/news/10793132-5559700-family-pass-for-berlin-families-with-new.en.html"
-  },
-  {
-   "cat": "news",
-   "title": "Berlin teachers win national award for 'Raketenklasse'",
-   "summary": "A Berlin teaching team was honoured with a national teaching prize.",
-   "details": "A team of Berlin teachers received a national teaching award for their 'Raketenklasse' (rocket class) project.",
-   "date": "2026-11-30",
-   "source": "berlin.de",
-   "url": "https://www.berlin.de/en/news/10790306-5559700-teachers-from-berlin-receive-teaching-aw.en.html"
   },
   {
    "cat": "events",
@@ -438,6 +420,55 @@
    "date": "2026-12-03",
    "source": "The Berliner",
    "url": "https://www.the-berliner.com/english-news-berlin/overcrowding-in-berlins-psychiatric-hospitals-reaches-record-high/"
+  },
+  {
+   "cat": "news",
+   "title": "Hundreds gather at Rigaer Straße demonstration",
+   "summary": "Protesters gathered as evictions began at an apartment building on Rigaer Straße 94.",
+   "details": "Hundreds of people protested on Tuesday morning as evictions began at an apartment building at Rigaer Straße 94.",
+   "date": "2026-12-15",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/hundreds-gather-at-rigaer-str-demonstration/"
+  },
+  {
+   "cat": "news",
+   "title": "Hacker attack on the Berlin Senate is worse than expected",
+   "summary": "The data breach is more serious than first thought; affected people are asked to contact the Senate by email.",
+   "details": "The Senate says the data breach is more serious than first believed. People who may be affected are asked to contact the Senate by email.",
+   "date": "2026-12-14",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/hacker-attack-on-berlin-senate-worse-than-expected/"
+  },
+  {
+   "cat": "news",
+   "title": "The Berlin Wall could become a World Heritage Site",
+   "summary": "A decision on World Heritage status is expected in spring 2027.",
+   "details": "The Berlin Wall is being considered for UNESCO World Heritage status, with a decision expected in spring 2027.",
+   "date": "2026-12-10",
+   "source": "The Berliner",
+   "url": "https://www.the-berliner.com/english-news-berlin/the-berlin-wall-could-become-a-world-heritage-site/"
+  },
+  {
+   "cat": "xmas",
+   "title": "Christmas Garden Berlin",
+   "summary": "The Botanical Garden becomes a glowing winter fairytale at night.",
+   "details": "The Botanical Garden's greenhouses and paths are lit in colour, with light shows, dreamlike forests and 3D light figures.",
+   "date": "2026-11-18",
+   "end": "2027-01-10",
+   "place": "Botanischer Garten Berlin",
+   "source": "berlin.de",
+   "url": "https://www.berlin.de/en/events/december/"
+  },
+  {
+   "cat": "events",
+   "title": "The Magic of a Winter Night: young musicians",
+   "summary": "Talented young musicians play in a winter concert.",
+   "details": "Professor Katarzyna Dondalska introduces talented young musicians in an evening concert.",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "place": "Humboldt-Bibliothek",
+   "source": "visitBerlin",
+   "url": "https://www.visitberlin.de/en/events/concerts-berlin/all?page=90"
   }
  ]
 }
